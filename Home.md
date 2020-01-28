@@ -1,17 +1,17 @@
 ###  Code Pattern
-# Test Driven Development (TDD) in NodeJS
+# Test Driven Development (TDD) in Node.js
 
 By Grant Steinfeld <grant.steinfeld@ibm.com>
 
 [get the code](https://github.com/IBM/TDD-NodeJS-Containers)
 
 ### Summary
-This code pattern showcases test driven development(TDD) methodologies when designing and developing a NodeJS microservice based application. To illustrate these methodologies we will be using a world class currency exchange microservice, built with modern JavaScript.
+This code pattern showcases test driven development(TDD) methodologies when designing and developing a Node.js microservice based application. To illustrate these methodologies we will be using a world class currency exchange microservice, built with modern JavaScript.
 
 
 ### Technologies
 
-* NodeJS
+* Node.js
 * Continuous Delivery
 * Microservices
 
@@ -20,7 +20,7 @@ This code pattern showcases test driven development(TDD) methodologies when desi
 
 > TDD is a style of programming that closely intertwines coding, testing, and designing. To illustrate, when designing the functionality of your application, you would write unit-tests first then implement the code afterwards.
 
-> This code pattern will show you how to create a world class currency conversion microservice using Test Driven Development (TDD) in NodeJS.  This code pattern is a microservice that is a part of the [Bee Travels project](https://github.com/bee-travels)
+> This code pattern will show you how to create a world class currency conversion microservice using Test Driven Development (TDD) in Node.js.  This code pattern is a microservice that is a part of the [Bee Travels project](https://github.com/bee-travels)
 
 ### When you have completed this code pattern, you will understand how to:
 
@@ -28,7 +28,7 @@ This code pattern showcases test driven development(TDD) methodologies when desi
 * Incorporate tests throughout the development lifecycle - deploy lifecycle will make your life easier, coding fun and be confident that your application will run as best as possible even after code changes due to either new feature requests or bug fixes are requested or found in QA
 * Write test first that break - philosophy
 * Design and create a microservice with a REST interface that is documented with a test harness automatically provided by OpenAPI connect aka [Swagger](https://swagger.io/) definitions, by just adding a simple swagger.yaml file!  
-* Use this simple microservice application as a basis to create awesome world class microservices using NodeJS and the latest version of ECMA Script
+* Use this simple microservice application as a basis to create awesome world class microservices using Node.js and the latest version of ECMA Script
 
 
 ## Design time Flow
